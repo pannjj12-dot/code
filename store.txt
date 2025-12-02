@@ -1,0 +1,12 @@
+001 shampoo 20 120
+002 soap 25 45
+003 detergent 8 180
+004 tissue 20 60
+005 toothbrush 15 35
+006 toothpaste 12 90
+007 mop 5 250
+008 trashbag 30 55
+009 sponge 18 40
+010 dishwash 10 150
+
+011 ingx 5 10
